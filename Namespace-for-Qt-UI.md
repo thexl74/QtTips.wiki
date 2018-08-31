@@ -2,7 +2,7 @@ When you create new Designer Form Class, specify class name with namespace, e.g.
 
 MainWindow.h:
 
-```c++
+```xml
 namespace ProjectName {
   namespace Ui {
     class MainWindow;
