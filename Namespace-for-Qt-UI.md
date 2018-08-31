@@ -1,7 +1,6 @@
 When you create new Designer Form Class, specify class name with namespace, e.g. ProjectName::MainWindow. Qt Creator will automatically generate the following code.
 
 MainWindow.h:
-
 ```c++
 namespace ProjectName {
   namespace Ui {
