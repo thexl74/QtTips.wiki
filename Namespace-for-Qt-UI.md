@@ -2,7 +2,7 @@ When you create new Designer Form Class, specify class name with namespace, e.g.
 
 MainWindow.h:
 
-```xml
+```c++
 namespace ProjectName {
   namespace Ui {
     class MainWindow;
@@ -16,8 +16,10 @@ namespace ProjectName {
     Ui::MainWindow *ui;
   };
 } // namespace ProjectName
+```
 
 MainWindow.ui:
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <ui version="4.0">
  <class>ProjectName::MainWindow</class>
