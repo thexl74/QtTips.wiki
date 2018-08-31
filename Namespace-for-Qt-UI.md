@@ -2,7 +2,8 @@ When you create new Designer Form Class, specify class name with namespace, e.g.
 
 MainWindow.h:
 
-`namespace ProjectName {`
+```c++
+namespace ProjectName {
   namespace Ui {
     class MainWindow;
   }
@@ -35,4 +36,5 @@ MainWindow.ui:
  </widget>
  <resources/>
  <connections/>
-</ui>`
+</ui>
+```
